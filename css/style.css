@@ -153,3 +153,10 @@ footer li{margin-bottom:.35rem}
 /* vídeo num tamanho confortável, alinhado com o título */
 .video-moldura{max-width:880px}
 @media (max-width:575.98px){.hero .btn{flex:1 1 auto}}
+
+/* resultado do calendário: borda inteira com fundo tingido (em vez da barra lateral) */
+.cal-resultado{border:2px solid #c9d6c3;border-radius:.5rem}
+.cal-resultado.bom{border-color:#2f7d4f}
+.cal-resultado.ruim{border-color:#c98a00}
+/* respiro lateral maior no celular (16px) */
+@media (max-width:575.98px){.container{padding-inline:1rem}}
