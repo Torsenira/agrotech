@@ -134,3 +134,22 @@ footer li{margin-bottom:.35rem}
 
 /* evita rolagem horizontal no celular (espaçamento g-5 maior que a margem do container) */
 @media (max-width:991.98px){.row.g-5{--bs-gutter-x:1.5rem}}
+
+/* ===== Ajustes visuais (botões e alinhamentos) ===== */
+/* texto sempre centralizado na vertical e na horizontal dentro dos botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:.4rem}
+.btn-sol,.btn-contorno,.btn-contorno-verde{min-height:48px}
+/* botão amarelo dentro da faixa escura: o texto herdava o amarelo dos links e sumia */
+.secao-escura a.btn-sol,.secao-escura a.btn-sol:hover{color:var(--solo)}
+/* botão de contorno verde (usado em fundo claro) no mesmo padrão dos outros */
+.btn-contorno-verde{border:2px solid var(--verde);color:var(--verde);font-weight:600;padding:.7rem 1.4rem;border-radius:.4rem;background:transparent}
+.btn-contorno-verde:hover,.btn-contorno-verde:focus-visible{background:var(--verde);color:#fff;border-color:var(--verde)}
+/* atalhos "Nesta página": altura de toque e texto centralizado */
+.atalhos a{display:inline-flex;align-items:center;min-height:44px;padding:.4rem 1rem}
+/* nota da conversa de exemplo: estava herdando o texto claro do topo e ficava invisível */
+.hero .zap-nota{color:#5b5348}
+/* linha do rodapé ocupa a largura toda (o limite de 62ch dos parágrafos cortava a linha) */
+.rodape-fim{max-width:none}
+/* vídeo num tamanho confortável, alinhado com o título */
+.video-moldura{max-width:880px}
+@media (max-width:575.98px){.hero .btn{flex:1 1 auto}}
